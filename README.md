@@ -1,14 +1,14 @@
-# Mapbox-like map styles for OsmAnd
+# Meridian — clean day/night map styles for OsmAnd
 
-Three map styles for [OsmAnd](https://osmand.net) (tested on 5.4) with the
-colours of the Mapbox basemaps. Each one has a day and a night variant inside
-the same file, and OsmAnd switches between them with its day/night mode.
+Three map styles for [OsmAnd](https://osmand.net) (tested on 5.4) with a calm,
+modern basemap palette. Each one has a day and a night variant inside the same
+file, and OsmAnd switches between them with its day/night mode.
 
-| Style | Inspired by | Good for |
+| Style | Character | Good for |
 |---|---|---|
-| `mapbox_standard` | Mapbox Standard (day / night light preset) | everyday browsing, public transport |
-| `mapbox_navigation` | Mapbox Navigation Day / Night | driving |
-| `mapbox_outdoors` | Mapbox Outdoors (night variant is our own, on the Standard night base) | cycling, hiking |
+| `meridian_standard` | soft land, blue-grey roads, navy night | everyday browsing, public transport |
+| `meridian_navigation` | white roads, strong highways, slate night | driving |
+| `meridian_outdoors` | beige land, rich greens, visible trails; navy night | cycling, hiking |
 
 The styles only recolour OsmAnd's default renderer (`depends="default"`): every
 object rule, icon, route layer and render setting of the default style keeps
@@ -28,8 +28,8 @@ working. The difference is colour only.
    `Android/data/net.osmand.plus/files/rendering/`
    (or `net.osmand` for the free version).
 2. Restart OsmAnd.
-3. *Configure map → Map style* and pick **Mapbox standard**, **Mapbox
-   navigation** or **Mapbox outdoors**. The style is remembered per profile.
+3. *Configure map → Map style* and pick **Meridian standard**, **Meridian
+   navigation** or **Meridian outdoors**. The style is remembered per profile.
 
 ## Palettes
 
@@ -42,19 +42,17 @@ buildings) or with transparency (outer boundary line).
 
 Where the colours come from:
 
-- **Navigation** and **Outdoors (day)** — literal colours from the Mapbox style
-  JSON (`navigation-day-v1`, `navigation-night-v1`, `outdoors-v12`), evaluated
-  at zoom 15.
-- **Standard** — sampled from top-down renders of Mapbox Standard with the
-  `day` and `night` light presets.
-- Paths, tracks and cycleways in Outdoors are grey/brown instead of Mapbox's
-  white dashes, which OsmAnd would draw invisibly on the beige land.
+- The palettes were tuned against widely used web basemap colour schemes
+  (Mapbox's public basemaps among them) and then adjusted for OsmAnd's renderer.
+- Paths, tracks and cycleways in Outdoors are grey/brown rather than white
+  dashes, which OsmAnd would draw invisibly on the beige land.
+- The Outdoors night variant is our own, built on the Standard night base.
 
-## Not affiliated with Mapbox
+## Not affiliated
 
-This is an independent project. It is not made, endorsed or supported by
-Mapbox. "Mapbox" names the visual reference only. No Mapbox code, data, fonts
-or icons are included — only colour values.
+Independent project, not made, endorsed or supported by Mapbox or any other
+map provider. No third-party code, data, fonts or icons are included — only
+colour values.
 
 ## License
 
