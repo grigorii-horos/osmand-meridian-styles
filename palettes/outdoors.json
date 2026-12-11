@@ -1,0 +1,165 @@
+{
+  "name": "Mapbox outdoors",
+  "roles": {
+    "land": {
+      "day": "#e0e0d1",
+      "night": "#2b2f43"
+    },
+    "water": {
+      "day": "#79bcec",
+      "night": "#12233b"
+    },
+    "water_label": {
+      "day": "#2f6fa0",
+      "night": "#788dba"
+    },
+    "wood": {
+      "day": "#83cc66",
+      "night": "#24443a"
+    },
+    "park": {
+      "day": "#a7dd88",
+      "night": "#2c4a42"
+    },
+    "grass": {
+      "day": "#b4de9c",
+      "night": "#2f463f"
+    },
+    "farmland": {
+      "day": "#d1dd88",
+      "night": "#3a424c"
+    },
+    "building": {
+      "day": "#c9c6b6",
+      "night": "#353a4f"
+    },
+    "building_stroke": {
+      "day": "#afaf9d",
+      "night": "#242838"
+    },
+    "industrial": {
+      "day": "#d1d4e0",
+      "night": "#2e3347"
+    },
+    "commercial": {
+      "day": "#eae7c8",
+      "night": "#46414d"
+    },
+    "residential_area": {
+      "day": "#e0e0dc",
+      "night": "#2c3044"
+    },
+    "retail": {
+      "day": "#eae7c8",
+      "night": "#46414d"
+    },
+    "military": {
+      "day": "#c7c7a8",
+      "night": "#33303f"
+    },
+    "education": {
+      "day": "#e0cfae",
+      "night": "#434347"
+    },
+    "hospital": {
+      "day": "#e6cabc",
+      "night": "#3c3248"
+    },
+    "sport": {
+      "day": "#c2e996",
+      "night": "#2f4a42"
+    },
+    "sand": {
+      "day": "#d6e28d",
+      "night": "#434347"
+    },
+    "glacier": {
+      "day": "#edf3f8",
+      "night": "#4a5266"
+    },
+    "road_motorway": {
+      "day": "#ff9f80",
+      "night": "#60677b"
+    },
+    "road_trunk": {
+      "day": "#f8c987",
+      "night": "#60677b"
+    },
+    "road_primary": {
+      "day": "#f2f2f2",
+      "night": "#60677b"
+    },
+    "road_minor": {
+      "day": "#f2f2f2",
+      "night": "#60677b"
+    },
+    "road_service": {
+      "day": "#f2f2f2",
+      "night": "#555b6e"
+    },
+    "road_path": {
+      "day": "#a4a4a2",
+      "night": "#c9805a"
+    },
+    "road_casing": {
+      "day": "#babaab",
+      "night": "#1f2333"
+    },
+    "track": {
+      "day": "#9a8a72",
+      "night": "#e08a5e"
+    },
+    "cycleway": {
+      "day": "#a4a4a2",
+      "night": "#d08a62"
+    },
+    "rail": {
+      "day": "#9da092",
+      "night": "#5a6072"
+    },
+    "boundary": {
+      "day": "#a65966",
+      "night": "#8b74a8"
+    },
+    "label": {
+      "day": "#000000",
+      "night": "#c8ccd8"
+    },
+    "label_halo": {
+      "day": "#ffffff",
+      "night": "#1b2030"
+    },
+    "label_place": {
+      "day": "#000000",
+      "night": "#e6e8ef"
+    },
+    "label_road": {
+      "day": "#000000",
+      "night": "#b8bdca"
+    },
+    "label_poi_shop": {
+      "day": "#6b575e",
+      "night": "#d786bd"
+    },
+    "label_poi_food": {
+      "day": "#ae6e13",
+      "night": "#e9a46a"
+    },
+    "label_poi_park": {
+      "day": "#225309",
+      "night": "#9ad0a6"
+    },
+    "label_poi_other": {
+      "day": "#6b575e",
+      "night": "#b5a8d6"
+    },
+    "oneway_arrow": {
+      "day": "#8a8a80",
+      "night": "#7d859a"
+    },
+    "transit_stop": {
+      "day": "#6677cc",
+      "night": "#8ea2f0"
+    }
+  }
+}
